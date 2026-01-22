@@ -23,14 +23,12 @@ ul {
 /* TODO: Add your styles here */
 
 h1 {
-  text-align: center;
   margin-bottom: 30px;
   color: #333;
 }
 
-header>p {
-  display: flex;
-  justify-content: space-between;
+header {
+  text-align: center;
 }
 
 h2 {
